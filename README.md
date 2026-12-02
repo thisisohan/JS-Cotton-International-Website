@@ -25,3 +25,12 @@ The workflow page walks buyers through 18 stages, from the first inquiry and sam
 ## Built with
 
 The site runs on WordPress. The local project includes a Jannah child theme with custom templates for the apparel catalog and product pages.
+
+## Demo source code
+
+These selected excerpts come from the site's WordPress child theme. The complete site, its dependencies, and the configuration needed to build or run it remain private.
+
+| File | What it shows |
+| --- | --- |
+| [Product catalog template](demo%20source%20code/theme/archive-jsci-apparel.php) | Builds filter menus from product categories and renders garment cards with images, fabric, and GSM. |
+| [Product detail template](demo%20source%20code/theme/single-jsci-apparel.php) | Prepares gallery images, displays available garment specifications, and links to an inquiry for the selected product. |
