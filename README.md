@@ -4,6 +4,12 @@ The public website for JS Cotton International helps apparel buyers explore garm
 
 [Visit the live website](https://jscottoninternationalbd.com/) · [Browse products](https://jscottoninternationalbd.com/products/) · [See the production workflow](https://jscottoninternationalbd.com/production-workflow/) · [View careers](https://jscottoninternationalbd.com/career/)
 
+## Homepage
+
+![JS Cotton International homepage header and banner, with the main navigation and a garment factory photo](homepage-top.jpg)
+
+The homepage introduces the manufacturer and links to the factory overview, product catalog, and contact page.
+
 ## Product catalog
 
 ![Garment catalog with filters and product cards showing fabric and GSM](product-catalog.jpg)
